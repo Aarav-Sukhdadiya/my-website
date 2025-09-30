@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Sukhadiya | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Aarav Sukhadiya</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero fade-in">
+    <h1>Hello, I'm <span><br>Aarav Sukhadiya</span></h1>
+    <p>Innovative | Student | Problem Solver</p>
+    <a href="resume.pdf" class="btn">Download Resume</a>
+  </section>
+
+  <section id="about" class="about fade-in">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="your-photo.jpg" alt="Your Photo" class="profile-pic" />
+      <div>
+        <p>Brief bio about who you are, what you do, and your interests. Mention your key skills and areas of expertise.</p>
+        <h3>Skills</h3>
+        <ul class="skills">
+          <li>Python3</li>
+          <li>Java</li>
+          <li>C++</li>
+          <li>Html/Css</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects fade-in">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="project1.png" alt="Project 1 screenshot">
+        <h3>Project One</h3>
+        <p>Short description of project one. Built with HTML, CSS, JavaScript.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="project2.png" alt="Project 2 screenshot">
+        <h3>Project Two</h3>
+        <p>Short description of project two. Built with React and Node.js.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:you@example.com">aaravsukhadiya6@example.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Aarav Sukhadiya. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.2, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => { appearOnScroll.observe(fader); });
+  </script>
+</body>
+</html>
